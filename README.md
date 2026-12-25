@@ -114,11 +114,11 @@ Description:
 Developed an end-to-end market intelligence and analytics solution of a wind turbine manufacturer by examining data acquired from ocean monitoring services including Copernicus Marine Service and NASA.
 
 What it shows:
-Demonstrates strong knowledge of web scraping, natural language processing (NLP), data preprocessing, sentiment analysis, topic modeling, exploratory data analysis (EDA), and data visualization. Highlights the ability to collect and analyze unstructured and structured data, uncover market trends, generate actionable business insights, and build data-driven solutions for competitive intelligence, market research, and predictive maintenance applications.
+Demonstrates strong knowledge of web scraping,data preprocessing,exploratory data analysis (EDA) and data visualization. Highlights the ability to collect and analyze unstructured and structured data, uncover market trends, generate actionable business insights and build data-driven solutions for competitive intelligence, market research, and predictive maintenance applications.
 
 
 👤 About Me
 
-I am an aspiring Data Scientist with hands‑on experience in Python‑based data analysis, machine learning, and visualization. I am actively seeking opportunities where I can apply data‑driven thinking to real‑world problems.
+I am an aspiring Data Scientist with hands on experience in Python based data analysis, machine learning and visualization. I am actively seeking opportunities where I can apply data driven thinking to real world problems.
 
 Thank you for reviewing my work.
