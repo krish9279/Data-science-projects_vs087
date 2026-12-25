@@ -111,7 +111,7 @@ What it shows: Demonstrates strong knowledge of computer vision, image processin
 🔟 Market Analysis    
 
 Description:
-Developed an end-to-end market intelligence and analytics solution of a wind turbine manufacturer by examining data acquired from Ocean Monitoring services including Copernicus Marine Service and NASA
+Developed an end-to-end market intelligence and analytics solution of a wind turbine manufacturer by examining data acquired from ocean monitoring services including Copernicus Marine Service and NASA.
 
 What it shows:
 Demonstrates strong knowledge of web scraping, natural language processing (NLP), data preprocessing, sentiment analysis, topic modeling, exploratory data analysis (EDA), and data visualization. Highlights the ability to collect and analyze unstructured and structured data, uncover market trends, generate actionable business insights, and build data-driven solutions for competitive intelligence, market research, and predictive maintenance applications.
